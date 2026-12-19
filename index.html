@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HWPX → Markdown 변환기 | 파일은 내 컴퓨터에서만 처리됩니다</title>
+<meta name="description" content="한글 HWPX 문서를 AI가 읽기 좋은 Markdown으로 변환합니다. 업로드 없이 브라우저 안에서만 처리됩니다.">
+<meta name="keywords" content="hwpx 마크다운 변환, 한글 문서 AI 붙여넣기, HWPX Markdown, 한글 파일 변환">
+<meta property="og:title" content="HWPX → Markdown 변환기">
+<meta property="og:description" content="업로드 없이 브라우저 안에서 한글 HWPX 문서를 Markdown으로 변환합니다.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="badge">🔒 업로드 없음 · 브라우저 내 처리</div>
+  <h1>HWPX → Markdown 변환기</h1>
+  <p class="sub">한글 문서를 ChatGPT·Claude에 붙여넣기 좋은 Markdown으로 바꿉니다.<br>
+  파일은 서버로 전송되지 않고, 이 브라우저 안에서만 변환됩니다.</p>
+</header>
+
+<main>
+  <section id="drop" tabindex="0" aria-label="HWPX 파일 선택">
+    <div class="drop-icon">📄</div>
+    <p><strong>.hwpx 파일을 끌어다 놓으세요</strong></p>
+    <p class="hint">또는 클릭해서 선택 · 제목·굵은 글씨·표·목록 구조 유지</p>
+    <input type="file" id="file" accept=".hwpx,.hwp" hidden>
+  </section>
+  <p style="text-align:center;margin:14px 0 0">
+    <button id="sample" type="button">샘플 파일로 바로 시험하기</button>
+  </p>
+
+  <p id="status" role="status"></p>
+  <div id="hwp-guide" hidden>
+    <strong>구형 .hwp 파일은 아직 직접 변환할 수 없습니다.</strong>
+    한글에서 파일을 열고 <em>파일 → 다른 이름으로 저장 → 파일 형식: HWPX</em>로 저장한 뒤,
+    그 .hwpx 파일을 여기에 넣어 주세요.
+  </div>
+
+  <section id="result" hidden>
+    <div class="toolbar">
+      <span id="stats"></span>
+      <div>
+        <button id="copy">📋 복사</button>
+        <button id="download" class="primary">⬇ .md 다운로드</button>
+      </div>
+    </div>
+    <div class="panes">
+      <div><h2>Markdown</h2><textarea id="md" spellcheck="false"></textarea></div>
+      <div><h2>미리보기</h2><article id="preview"></article></div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <h2>자주 묻는 질문</h2>
+    <details><summary>파일이 서버로 올라가나요?</summary>
+      <p>아니요. 변환은 전부 이 브라우저 안에서 일어납니다. 인터넷 연결을 끊고도 동작합니다.</p></details>
+    <details><summary>.hwp 파일도 되나요?</summary>
+      <p>구형 .hwp는 바이너리 형식이라 아직 지원하지 않습니다. 한글에서 HWPX로 저장하면 바로 변환됩니다.</p></details>
+    <details><summary>표와 제목이 유지되나요?</summary>
+      <p>제목 스타일, 굵은 글씨, 표, 목록, 각주를 Markdown 구조로 옮깁니다. 복잡한 레이아웃·도형은 단순화될 수 있습니다.</p></details>
+  </section>
+</main>
+<footer>HWPX → Markdown · 로컬 처리 · 개인정보 수집 없음 · <a href="privacy.html">개인정보 처리방침</a></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

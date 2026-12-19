@@ -1,0 +1,34 @@
+:root{--ink:#17202b;--muted:#5b6b7c;--accent:#0f766e;--accent2:#115e59;--bg:#f6f8f7;--card:#fff;--line:#dce5e1}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:var(--bg)}
+header{text-align:center;padding:48px 20px 8px}
+.badge{display:inline-block;background:#e6f4f1;color:var(--accent2);font-weight:700;font-size:13px;padding:6px 12px;border-radius:999px}
+h1{font-size:clamp(28px,5vw,42px);margin:16px 0 8px;letter-spacing:-.02em}
+.sub{color:var(--muted);line-height:1.6;margin:0}
+main{max-width:980px;margin:28px auto;padding:0 20px 40px}
+#drop{background:var(--card);border:2px dashed #9fc6bf;border-radius:18px;padding:44px 20px;text-align:center;cursor:pointer;transition:.15s}
+#drop:hover,#drop.over{border-color:var(--accent);background:#effaf7}
+.drop-icon{font-size:44px}
+#drop p{margin:8px 0 0;font-size:18px}
+.hint{color:var(--muted);font-size:14px}
+#status{text-align:center;color:var(--muted);min-height:22px}
+#hwp-guide{background:#fff8e6;border:1px solid #f0d48a;border-radius:12px;padding:16px 18px;line-height:1.6}
+#result{margin-top:20px}
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+#stats{color:var(--muted);font-size:14px}
+button{font:inherit;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px 16px;cursor:pointer}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+button:hover{filter:brightness(.97)}
+.panes{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:760px){.panes{grid-template-columns:1fr}}
+.panes h2{font-size:14px;color:var(--muted);margin:0 0 8px}
+textarea{width:100%;height:480px;resize:vertical;border:1px solid var(--line);border-radius:12px;padding:16px;font:13.5px/1.65 ui-monospace,Menlo,monospace;background:#0f1b24;color:#d7f0e8}
+#preview{height:480px;overflow:auto;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 22px;line-height:1.7}
+#preview table{border-collapse:collapse;width:100%}
+#preview th,#preview td{border:1px solid var(--line);padding:6px 10px;text-align:left}
+.faq{margin-top:44px}
+.faq h2{font-size:20px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:10px 0}
+summary{font-weight:700;cursor:pointer}
+details p{color:var(--muted);line-height:1.6}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:24px}
