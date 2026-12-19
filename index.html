@@ -9,6 +9,13 @@
 <meta property="og:title" content="HWPX → Markdown 변환기">
 <meta property="og:description" content="업로드 없이 브라우저 안에서 한글 HWPX 문서를 Markdown으로 변환합니다.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://feelandbe-creator.github.io/hwpx-markdown-converter/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://feelandbe-creator.github.io/hwpx-markdown-converter/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"HWPX → Markdown 변환기","url":"https://feelandbe-creator.github.io/hwpx-markdown-converter/","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":"ko-KR","description":"한글 HWPX 문서를 업로드 없이 브라우저 안에서 Markdown으로 변환합니다.","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}
+</script>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -59,9 +66,22 @@
       <p>구형 .hwp는 바이너리 형식이라 아직 지원하지 않습니다. 한글에서 HWPX로 저장하면 바로 변환됩니다.</p></details>
     <details><summary>표와 제목이 유지되나요?</summary>
       <p>제목 스타일, 굵은 글씨, 표, 목록, 각주를 Markdown 구조로 옮깁니다. 복잡한 레이아웃·도형은 단순화될 수 있습니다.</p></details>
+    <details><summary>어떤 문서를 변환하면 좋나요?</summary>
+      <p>공고문, 보고서, 회의자료, 강의자료처럼 AI에게 요약·질의응답을 맡길 한글 문서에 적합합니다. 변환한 Markdown을 복사해 ChatGPT·Claude 등에 붙여넣으세요.</p></details>
+    <details><summary>설치나 회원가입이 필요한가요?</summary>
+      <p>아니요. 웹페이지에서 바로 사용합니다. 파일은 브라우저 안에서만 처리되고 수집되지 않습니다.</p></details>
+    <details><summary>변환이 이상하거나 필요한 기능이 있으면요?</summary>
+      <p>문서 원본은 올리지 말고, 어떤 구조가 깨졌는지만 알려 주세요. <a href="https://github.com/feelandbe-creator/hwpx-markdown-converter/issues/new?title=%5B%ED%94%BC%EB%93%9C%EB%B0%B1%5D%20&body=%EC%82%AC%EC%9A%A9%20%EB%AC%B8%EC%84%9C%20%EC%A2%85%EB%A5%98%3A%0A%EB%AC%B8%EC%A0%9C%20%EB%98%90%EB%8A%94%20%ED%95%84%EC%9A%94%ED%95%9C%20%EA%B8%B0%EB%8A%A5%3A%0A%EC%9C%A0%EB%A3%8C%EB%A1%9C%EB%9D%BC%EB%8F%84%20%EC%93%B8%20%EC%9D%98%ED%96%A5%EC%9D%B4%20%EC%9E%88%EB%82%98%EC%9A%94%3F%3A" target="_blank" rel="noopener">GitHub에 피드백 남기기</a> (GitHub 계정 필요, 공개 게시판입니다).</p></details>
+  </section>
+
+  <section class="faq">
+    <h2>이렇게 사용하세요</h2>
+    <details open><summary>1. HWPX 파일을 끌어다 놓기</summary><p>한글 문서(.hwpx)를 선택하면 제목·표·목록 구조를 유지한 Markdown으로 바뀝니다.</p></details>
+    <details open><summary>2. 복사해서 AI에 붙여넣기</summary><p>요약, 표 정리, 질의응답을 AI에게 맡기기 좋은 형태로 정리됩니다.</p></details>
+    <details open><summary>3. .md 파일로 저장하기</summary><p>노션, 옵시디언, 깃허브 등 Markdown을 쓰는 곳에 보관할 수 있습니다.</p></details>
   </section>
 </main>
-<footer>HWPX → Markdown · 로컬 처리 · 개인정보 수집 없음 · <a href="privacy.html">개인정보 처리방침</a></footer>
+<footer>HWPX → Markdown · 로컬 처리 · 개인정보 수집 없음 · <a href="privacy.html">개인정보 처리방침</a> · <a href="https://github.com/feelandbe-creator/hwpx-markdown-converter/issues" target="_blank" rel="noopener">피드백</a></footer>
 <script type="module" src="app.js"></script>
 </body>
 </html>
